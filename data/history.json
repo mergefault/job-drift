@@ -135770,5 +135770,915 @@
     "evidence": {
       "url": "https://jobs.ashbyhq.com/ramp/f65b0f22-e2b1-4081-b4db-a4a0b0e31055"
     }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:7783835:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:7783835",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7783835?gh_jid=7783835"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8087792:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8087792",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-11-19T16:25:55.000Z",
+    "after": "2026-12-02T15:00:27.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8087792?gh_jid=8087792"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8143649:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8143649",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8143649?gh_jid=8143649"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8172873:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8172873",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8172873?gh_jid=8172873"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8239175:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8239175",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8239175?gh_jid=8239175"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8243552:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "cloudflare:8243552",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "title",
+    "before": "Senior Product Manager - Threat Intel",
+    "after": "Principal/Senior Product Manager - Threat Intel",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8243552?gh_jid=8243552"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8243552:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8243552",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-11-10T00:03:42.000Z",
+    "after": "2026-12-02T19:02:10.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8243552?gh_jid=8243552"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8243552:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8243552",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "a36b8d31528ce9d97209c4b8854a34db2bc690809a35564fe6996ba61065bc93",
+    "after": "af306b99e41feab955718317be680a03bf7815ffdca4f00709347bd17f52c91b",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8243552?gh_jid=8243552"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8304060:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8304060",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8304060?gh_jid=8304060"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8304855:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8304855",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8304855?gh_jid=8304855"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8370842:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8370842",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-11-18T19:38:08.000Z",
+    "after": "2026-12-02T19:00:41.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8370842?gh_jid=8370842"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8370842:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8370842",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "d90bff905fb071b4e0997398c9b84ae5c797126ec676c540f0fb06f96692455f",
+    "after": "7357851bb54434e0aac4c8945674458d20492ab2792549e9f58bd9c89a54c0cf",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8370842?gh_jid=8370842"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8378849:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8378849",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8378849?gh_jid=8378849"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8378851:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8378851",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8378851?gh_jid=8378851"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8386814:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8386814",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8386814?gh_jid=8386814"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8401185:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8401185",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-02T00:51:32.000Z",
+    "after": "2026-12-02T20:45:08.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8401185:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8401185",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "11c37135cac33cf78a650ca02993067cacda17930d7996b956caa9c1f43a997f",
+    "after": "5e1e8f20b410d1ff129787a82882a71c1dc4e11110f23a26c8b3c1313e07892b",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8401185?gh_jid=8401185"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8405298:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8405298",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8405298?gh_jid=8405298"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8406689:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8406689",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-02T00:56:32.000Z",
+    "after": "2026-12-02T20:50:05.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8406689?gh_jid=8406689"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8406689:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8406689",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "bbfc52bb4c5fc4fa932cd17180567a06a2da0f9fdd153d68163455aa0321014e",
+    "after": "135016a5e8d51573240fa777ffc463fec2fba5c2e9467e34315be1babe024a1d",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8406689?gh_jid=8406689"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8406806:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8406806",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-02T00:57:55.000Z",
+    "after": "2026-12-02T20:55:04.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8406806:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8406806",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "b41cc6fbe978aa6b9354200cff5afad9058176b17e89113f41a959f27ad0990f",
+    "after": "aed38f5eed8898eb834b04dfde42de1a8b51d60318878f4467b28cb27128f7a8",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8406806?gh_jid=8406806"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8407679:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8407679",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-02T01:17:43.000Z",
+    "after": "2026-12-02T21:02:16.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8407679?gh_jid=8407679"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8407679:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8407679",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "6bcadc01c478cd2804144d6658f4b076b06b347edc348368bc478984f3dc5e8e",
+    "after": "d638ff5e55c1f53da22be77f34d20ac84ff76543a220f5055875885c1381fb2d",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8407679?gh_jid=8407679"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8411710:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8411710",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-01T22:19:37.000Z",
+    "after": "2026-12-02T16:52:39.000Z",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8411710:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8411710",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "5fe2d53331b20e225f81645f908e4de2a40a2953a11c184bb245e9e74a58313b",
+    "after": "450950b9e526880ac773b21a4ffe7dbe506b3779df9225f19c41bc7b39856e00",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8411710?gh_jid=8411710"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8415925:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8415925",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8415944:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8415944",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415944?gh_jid=8415944"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8415946:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8415946",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415946?gh_jid=8415946"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8417466:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8417466",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8417466?gh_jid=8417466"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8418607:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8418607",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8418607?gh_jid=8418607"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8418860:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8418860",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8418860?gh_jid=8418860"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8419482:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8419482",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8419482?gh_jid=8419482"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8419904:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8419904",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8419904?gh_jid=8419904"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8430515:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8430515",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8430515?gh_jid=8430515"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8430872:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8430872",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8430872?gh_jid=8430872"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8434655:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8434655",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8434655?gh_jid=8434655"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:cloudflare:8436642:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8436642",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:notion:2598a1ed-5164-40fd-be3a-28aa5e72f083:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "notion:2598a1ed-5164-40fd-be3a-28aa5e72f083",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/2598a1ed-5164-40fd-be3a-28aa5e72f083"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:notion:92de7ece-b7d9-4b2a-b9cb-b978cc690a46:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "notion:92de7ece-b7d9-4b2a-b9cb-b978cc690a46",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": "title",
+    "before": "Payroll Analyst, AMER",
+    "after": "Payroll Analyst, Americas",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/92de7ece-b7d9-4b2a-b9cb-b978cc690a46"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:notion:a92eb06e-8ef3-4118-b496-94f3cdf8005d:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "notion:a92eb06e-8ef3-4118-b496-94f3cdf8005d",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": "descriptionHash",
+    "before": "9d407088cffdd005f84c3098bbb1074b36e24303834b16d13d3a6f1a5a99cc4b",
+    "after": "893fa51361229da6ce18da1192669b2e7cee19521ad8aabb61f7dcc9cb13da68",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/a92eb06e-8ef3-4118-b496-94f3cdf8005d"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:notion:d7679f6b-c58b-40e6-8a0c-18f47808f7e7:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "notion:d7679f6b-c58b-40e6-8a0c-18f47808f7e7",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/d7679f6b-c58b-40e6-8a0c-18f47808f7e7"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:notion:eed9cbca-72a2-49b3-b80f-0d6871de7492:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "notion:eed9cbca-72a2-49b3-b80f-0d6871de7492",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/eed9cbca-72a2-49b3-b80f-0d6871de7492"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:03e2d4e1-73ad-4f09-a058-2eb9ce34c2bc:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:03e2d4e1-73ad-4f09-a058-2eb9ce34c2bc",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Technical Consultant, Mid-Market",
+    "after": "Technical Consultant | Mid-Market",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/03e2d4e1-73ad-4f09-a058-2eb9ce34c2bc"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:0d731586-3626-48fb-9dc5-3061ae5fd240:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "ramp:0d731586-3626-48fb-9dc5-3061ae5fd240",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/0d731586-3626-48fb-9dc5-3061ae5fd240"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:100c09be-f179-406f-893e-8a212f32c642:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:100c09be-f179-406f-893e-8a212f32c642",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Technical Consultant, Commercial",
+    "after": "Technical Consultant | Commercial",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/100c09be-f179-406f-893e-8a212f32c642"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:157bb000-868b-4a6d-9143-67619871812f:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:157bb000-868b-4a6d-9143-67619871812f",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/157bb000-868b-4a6d-9143-67619871812f"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:218e3fef-0fa7-4ad4-b401-9ba0c76c0ff0:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:218e3fef-0fa7-4ad4-b401-9ba0c76c0ff0",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/218e3fef-0fa7-4ad4-b401-9ba0c76c0ff0"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:220e674a-fc70-439f-bacf-687553ca59c9:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:220e674a-fc70-439f-bacf-687553ca59c9",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Solutions Consultant, Commercial",
+    "after": "Solutions Consultant | Commercial",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/220e674a-fc70-439f-bacf-687553ca59c9"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:29b679a8-9990-48c1-b91e-001c566ced27:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:29b679a8-9990-48c1-b91e-001c566ced27",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Solutions Consultant, Enterprise",
+    "after": "Solutions Consultant | Enterprise",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/29b679a8-9990-48c1-b91e-001c566ced27"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:2e27ba79-c95d-44de-ab75-ea90200ec9c0:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:2e27ba79-c95d-44de-ab75-ea90200ec9c0",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/2e27ba79-c95d-44de-ab75-ea90200ec9c0"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:318e7138-151e-4ed2-8b85-a017d234ef12:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:318e7138-151e-4ed2-8b85-a017d234ef12",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Manager, Mid-Market Solutions Consulting",
+    "after": "Manager, Solutions Consulting | Mid-Market",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/318e7138-151e-4ed2-8b85-a017d234ef12"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:32fb4396-1976-45de-8137-79e6eecf40b3:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:32fb4396-1976-45de-8137-79e6eecf40b3",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/32fb4396-1976-45de-8137-79e6eecf40b3"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:398a73d4-e10f-491f-884e-4ab0b5560bc6:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:398a73d4-e10f-491f-884e-4ab0b5560bc6",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Manager, Enterprise Technical Consulting",
+    "after": "Manager, Technical Consulting | Enterprise",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/398a73d4-e10f-491f-884e-4ab0b5560bc6"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:492823d8-9651-46cf-9d33-a632ef706879:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:492823d8-9651-46cf-9d33-a632ef706879",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Solutions Consultant, Post Sales, Mid-Market",
+    "after": "Solutions Consultant, Post Sales | Mid-Market",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/492823d8-9651-46cf-9d33-a632ef706879"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:4c24a55a-ea3b-4cea-a5b5-7862938616bf:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:4c24a55a-ea3b-4cea-a5b5-7862938616bf",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/4c24a55a-ea3b-4cea-a5b5-7862938616bf"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:50770187-f226-468a-823e-fe193287c59f:LOCATION_CHANGED:location",
+    "type": "LOCATION_CHANGED",
+    "jobId": "ramp:50770187-f226-468a-823e-fe193287c59f",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "location",
+    "before": "Remote (Sweden)",
+    "after": "Stockholm, SWE",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:50770187-f226-468a-823e-fe193287c59f:WORKPLACE_CHANGED:workplace",
+    "type": "WORKPLACE_CHANGED",
+    "jobId": "ramp:50770187-f226-468a-823e-fe193287c59f",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "workplace",
+    "before": "remote",
+    "after": "hybrid",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/50770187-f226-468a-823e-fe193287c59f"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:6a3f42e6-00d6-4e9d-9caa-9663ffac6d53:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:6a3f42e6-00d6-4e9d-9caa-9663ffac6d53",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/6a3f42e6-00d6-4e9d-9caa-9663ffac6d53"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:7fd0e6c9-202b-44ad-9742-4284b69b88a1:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:7fd0e6c9-202b-44ad-9742-4284b69b88a1",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Technical Consultant, Enterprise",
+    "after": "Technical Consultant | Enterprise",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/7fd0e6c9-202b-44ad-9742-4284b69b88a1"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:85bb97ba-b1fe-4a3b-be35-df4d40b7455e:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:85bb97ba-b1fe-4a3b-be35-df4d40b7455e",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/85bb97ba-b1fe-4a3b-be35-df4d40b7455e"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:8ca5c32b-e6c7-47e3-af23-291f122fa0f8:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:8ca5c32b-e6c7-47e3-af23-291f122fa0f8",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Solutions Consultant, Post Sales, Commercial",
+    "after": "Solutions Consultant, Post Sales | Commercial",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/8ca5c32b-e6c7-47e3-af23-291f122fa0f8"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:971abc99-f20b-43f0-91d6-90bcbfa2c8d9:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:971abc99-f20b-43f0-91d6-90bcbfa2c8d9",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Solutions Consultant, Post Sales, Enterprise",
+    "after": "Solutions Consultant, Post Sales | Enterprise",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/971abc99-f20b-43f0-91d6-90bcbfa2c8d9"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Solutions Consultant, Post Sales, Strategic",
+    "after": "Solutions Consultant, Post Sales | Strategic",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10"
+    }
+  },
+  {
+    "id": "2026-12-03T07:47:39.830Z:ramp:e45a8b6a-5029-4ca5-ac6f-5af940843c72:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "ramp:e45a8b6a-5029-4ca5-ac6f-5af940843c72",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "title",
+    "before": "Technical Consultant, Strategic",
+    "after": "Technical Consultant | Strategic",
+    "occurredAt": "2026-12-03T07:47:39.830Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/e45a8b6a-5029-4ca5-ac6f-5af940843c72"
+    }
   }
 ]
