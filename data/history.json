@@ -145654,5 +145654,19 @@
     "evidence": {
       "url": "https://jobs.ashbyhq.com/ramp/71d6bbfc-95dd-4e20-9876-8f732207abc5"
     }
+  },
+  {
+    "id": "2026-12-05T20:40:46.547Z:cloudflare:8406156:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8406156",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-05T16:33:40.000Z",
+    "occurredAt": "2026-12-05T20:40:46.547Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8406156?gh_jid=8406156"
+    }
   }
 ]
