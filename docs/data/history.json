@@ -145710,5 +145710,47 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8398613?gh_jid=8398613"
     }
+  },
+  {
+    "id": "2026-12-07T08:33:00.023Z:cloudflare:8143252:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8143252",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-06T14:03:12.000Z",
+    "after": "2026-12-07T06:39:38.000Z",
+    "occurredAt": "2026-12-07T08:33:00.023Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8143252?gh_jid=8143252"
+    }
+  },
+  {
+    "id": "2026-12-07T08:33:00.023Z:cloudflare:8172404:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8172404",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-07T08:33:00.023Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8172404?gh_jid=8172404"
+    }
+  },
+  {
+    "id": "2026-12-07T08:33:00.023Z:notion:76a87acc-4773-4dac-be09-72e140962089:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "notion:76a87acc-4773-4dac-be09-72e140962089",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-07T08:33:00.023Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/76a87acc-4773-4dac-be09-72e140962089"
+    }
   }
 ]
