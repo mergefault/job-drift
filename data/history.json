@@ -147698,5 +147698,425 @@
     "evidence": {
       "url": "https://jobs.ashbyhq.com/ramp/ed1cdf7e-eb48-43bf-abc7-b058224492fc"
     }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:7883803:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:7883803",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7883803?gh_jid=7883803"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8043305:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8043305",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8043305?gh_jid=8043305"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8087792:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "cloudflare:8087792",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "title",
+    "before": "Senior Systems Engineer",
+    "after": "Senior Systems Engineer, Cloudflare One Appliance Team",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8087792?gh_jid=8087792"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8087792:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8087792",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-09T16:47:22.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8087792?gh_jid=8087792"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8203730:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "cloudflare:8203730",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "title",
+    "before": "Senior Territory Account Executive, Central Eastern Europe - Digital Natives",
+    "after": "Senior Territory Account Executive, Ukraine",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8203730:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8203730",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-09T11:55:16.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8203730:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8203730",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "9ef9daea5fc21f9daa1ec44ac59b78cab33853037e65a6684dbecd814b035a0c",
+    "after": "349365dd96ab17b2f8c15c0abe7e3970ac4cef12109811bd900cd272edc489d7",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8203730?gh_jid=8203730"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8222732:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8222732",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-09T14:36:42.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8222732?gh_jid=8222732"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8288769:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8288769",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-09T15:28:10.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8288769?gh_jid=8288769"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8288769:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8288769",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "f5d312b30e020cb1d8cf488ee117f3b8aaa53092b4b2926e60940febc16a61f8",
+    "after": "7344c644508d2a64d6cea507c78468fec56733e62074ebc5a0d8c69667e35ae7",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8288769?gh_jid=8288769"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8304438:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8304438",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8304438?gh_jid=8304438"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8312254:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8312254",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-09T18:59:47.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8312254?gh_jid=8312254"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8312254:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8312254",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "1f880612494cb700aae73d2a8b0051644c197ecc00a87e8c00b1fd8a28c698cb",
+    "after": "e90df667f2092a249cb691728ba66f4c8a85cd19cc5ceea036b363cf7126a793",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8312254?gh_jid=8312254"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8312256:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8312256",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-09T18:59:47.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8312256:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8312256",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "4f9b210edce2d9bb45e862c7d829d51ea17c0c8c5c3b9dbeed5e308da60463d2",
+    "after": "70f6d1bc314ad6000ac01c2de4f1e63a194aaa9b15c1c201d3fb5ab6cf7aa884",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8359552:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8359552",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8359552?gh_jid=8359552"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8372428:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8372428",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-10T00:23:37.000Z",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8372428?gh_jid=8372428"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8431131:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8431131",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8431131?gh_jid=8431131"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8439673:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8439673",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8439673?gh_jid=8439673"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8440324:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8440324",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8440324?gh_jid=8440324"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:cloudflare:8470305:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8470305",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8470305?gh_jid=8470305"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:11e56782-ee28-4025-ba0e-76222b0bfcea:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "notion:11e56782-ee28-4025-ba0e-76222b0bfcea",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/11e56782-ee28-4025-ba0e-76222b0bfcea"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:5a7fce72-6fbd-4ccd-b559-db5ca2578361:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "notion:5a7fce72-6fbd-4ccd-b559-db5ca2578361",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/5a7fce72-6fbd-4ccd-b559-db5ca2578361"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:a44f0b68-2840-4fe6-ab39-72fa3797ece4:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "notion:a44f0b68-2840-4fe6-ab39-72fa3797ece4",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:b393c25a-2ce7-458d-800a-bf9e75ed070b:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "notion:b393c25a-2ce7-458d-800a-bf9e75ed070b",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/b393c25a-2ce7-458d-800a-bf9e75ed070b"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:c777ed1e-e23f-4b76-bc21-039aaf06c1de:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "notion:c777ed1e-e23f-4b76-bc21-039aaf06c1de",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": "descriptionHash",
+    "before": "fb31e9b5b88524a71e5e23f6025a6ee8a44a7dd0a0bd0e1becc3726bc5df244b",
+    "after": "25321714f1d1bab2fd906b88b8ae0d69180d67eeafd5d2e834ab2ca8bbd67176",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/c777ed1e-e23f-4b76-bc21-039aaf06c1de"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:f524ef6b-6a8a-4d73-b7ff-eac85bd6c887:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "notion:f524ef6b-6a8a-4d73-b7ff-eac85bd6c887",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": "descriptionHash",
+    "before": "5260cef8ebeae7c95d42c39052d46a0c9af13a26cb49df3303404d2bbf7444ff",
+    "after": "ae9e3c2254cb5dbfa183c125277b84792ea55e794049e536a4e51b5a7602054f",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/f524ef6b-6a8a-4d73-b7ff-eac85bd6c887"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:notion:f6181a34-210c-4b75-b7db-97042b76a8da:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "notion:f6181a34-210c-4b75-b7db-97042b76a8da",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:ramp:398a73d4-e10f-491f-884e-4ab0b5560bc6:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "ramp:398a73d4-e10f-491f-884e-4ab0b5560bc6",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "descriptionHash",
+    "before": "5cf542a49608f1c91b0d96250ebe57f334d84576b75c8fba3d71928dbcc87f9b",
+    "after": "7c568d64b9f2882912313ca76b704853d99f8739d5474158ff1fe38631641073",
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/398a73d4-e10f-491f-884e-4ab0b5560bc6"
+    }
+  },
+  {
+    "id": "2026-12-10T03:18:44.510Z:ramp:be75224c-854c-4a55-9da5-62ca2dcc09df:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "ramp:be75224c-854c-4a55-9da5-62ca2dcc09df",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-10T03:18:44.510Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/be75224c-854c-4a55-9da5-62ca2dcc09df"
+    }
   }
 ]
