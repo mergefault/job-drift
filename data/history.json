@@ -149210,5 +149210,61 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8387744?gh_jid=8387744"
     }
+  },
+  {
+    "id": "2026-12-13T21:55:40.333Z:cloudflare:8012884:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8012884",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-13T21:55:40.333Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8012884?gh_jid=8012884"
+    }
+  },
+  {
+    "id": "2026-12-13T21:55:40.333Z:cloudflare:8181043:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8181043",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-13T21:55:40.333Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8181043?gh_jid=8181043"
+    }
+  },
+  {
+    "id": "2026-12-13T21:55:40.333Z:cloudflare:8414004:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8414004",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-13T21:55:40.333Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8414004?gh_jid=8414004"
+    }
+  },
+  {
+    "id": "2026-12-13T21:55:40.333Z:cloudflare:8463701:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8463701",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-13T21:55:40.333Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8463701?gh_jid=8463701"
+    }
   }
 ]
