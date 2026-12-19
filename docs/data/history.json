@@ -152906,5 +152906,61 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
     }
+  },
+  {
+    "id": "2026-12-19T12:30:11.198Z:ramp:085e48b9-793b-4d35-840f-bd3f36640648:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "ramp:085e48b9-793b-4d35-840f-bd3f36640648",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-19T12:30:11.198Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648"
+    }
+  },
+  {
+    "id": "2026-12-19T12:30:11.198Z:ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-19T12:30:11.198Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7"
+    }
+  },
+  {
+    "id": "2026-12-19T12:30:11.198Z:ramp:a6f959cb-1076-40d5-bfd1-7293cc77826b:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "ramp:a6f959cb-1076-40d5-bfd1-7293cc77826b",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-19T12:30:11.198Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b"
+    }
+  },
+  {
+    "id": "2026-12-19T12:30:11.198Z:ramp:e963a548-bf8f-4788-8a5f-25f25926def1:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "ramp:e963a548-bf8f-4788-8a5f-25f25926def1",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-19T12:30:11.198Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1"
+    }
   }
 ]
