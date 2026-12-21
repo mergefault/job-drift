@@ -152990,5 +152990,75 @@
     "evidence": {
       "url": "https://jobs.ashbyhq.com/notion/98bb09a8-2fdf-4c12-84dd-8568553159d8"
     }
+  },
+  {
+    "id": "2026-12-21T05:53:36.527Z:cloudflare:8332956:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8332956",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-21T05:53:36.527Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8332956?gh_jid=8332956"
+    }
+  },
+  {
+    "id": "2026-12-21T05:53:36.527Z:cloudflare:8332958:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8332958",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-21T05:53:36.527Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8332958?gh_jid=8332958"
+    }
+  },
+  {
+    "id": "2026-12-21T05:53:36.527Z:cloudflare:8497397:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8497397",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-21T05:53:36.527Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497397?gh_jid=8497397"
+    }
+  },
+  {
+    "id": "2026-12-21T05:53:36.527Z:cloudflare:8497404:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8497404",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-21T05:53:36.527Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497404?gh_jid=8497404"
+    }
+  },
+  {
+    "id": "2026-12-21T05:53:36.527Z:notion:34a5e41b-1457-46ca-8e35-5cfc4ad81b3f:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "notion:34a5e41b-1457-46ca-8e35-5cfc4ad81b3f",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": "title",
+    "before": "SMB Marketing Manager",
+    "after": "Startup & Commercial Marketing Manager",
+    "occurredAt": "2026-12-21T05:53:36.527Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/34a5e41b-1457-46ca-8e35-5cfc4ad81b3f"
+    }
   }
 ]
