@@ -153466,5 +153466,145 @@
     "evidence": {
       "url": "https://jobs.ashbyhq.com/ramp/f2495eb1-ca1c-48ee-bdac-d50b0c8c0d16"
     }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8245501:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8245501",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8245501?gh_jid=8245501"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8274879:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "cloudflare:8274879",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "title",
+    "before": "Services Sales Manager - Professional Services",
+    "after": "Services Sales Consultant - Professional Services",
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8274879:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8274879",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-16T05:02:50.000Z",
+    "after": "2026-12-22T13:57:17.000Z",
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8274879:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8274879",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "3c2b30f1028340ce5ee917e7221d91e6e55ae33f7f460f274d0ef077096a558c",
+    "after": "1542909b2a2567a983e51e2af01ae3d98195818306689928b94273fd7d57cb00",
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8278383:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8278383",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8278383?gh_jid=8278383"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8326749:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8326749",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8326749?gh_jid=8326749"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:cloudflare:8497756:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "cloudflare:8497756",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497756?gh_jid=8497756"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:notion:a944b470-18fc-4f78-985e-b1160d4cb882:JOB_POSTED:job",
+    "type": "JOB_POSTED",
+    "jobId": "notion:a944b470-18fc-4f78-985e-b1160d4cb882",
+    "company": "notion",
+    "companyName": "Notion",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/notion/a944b470-18fc-4f78-985e-b1160d4cb882"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7:LOCATION_CHANGED:location",
+    "type": "LOCATION_CHANGED",
+    "jobId": "ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "location",
+    "before": "Remote (Canada)",
+    "after": "Toronto, ON",
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7"
+    }
+  },
+  {
+    "id": "2026-12-22T14:20:25.765Z:ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7:WORKPLACE_CHANGED:workplace",
+    "type": "WORKPLACE_CHANGED",
+    "jobId": "ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": "workplace",
+    "before": "remote",
+    "after": "hybrid",
+    "occurredAt": "2026-12-22T14:20:25.765Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7"
+    }
   }
 ]
