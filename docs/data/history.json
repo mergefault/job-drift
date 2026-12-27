@@ -154740,5 +154740,19 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/7272028?gh_jid=7272028"
     }
+  },
+  {
+    "id": "2026-12-27T22:27:40.007Z:cloudflare:8256872:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8256872",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-27T22:27:40.007Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8256872?gh_jid=8256872"
+    }
   }
 ]
