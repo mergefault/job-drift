@@ -154922,5 +154922,103 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8518255?gh_jid=8518255"
     }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:7504487:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:7504487",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-23T18:34:54.000Z",
+    "after": "2026-12-29T14:35:10.000Z",
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/7504487?gh_jid=7504487"
+    }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:8222732:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8222732",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8222732?gh_jid=8222732"
+    }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:8248873:TITLE_CHANGED:title",
+    "type": "TITLE_CHANGED",
+    "jobId": "cloudflare:8248873",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "title",
+    "before": "Sr. Technical Program Manager",
+    "after": "Senior Technical Program Manager, Compliance",
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8248873?gh_jid=8248873"
+    }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:8248873:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8248873",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-29T17:20:01.000Z",
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8248873?gh_jid=8248873"
+    }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:8323918:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "cloudflare:8323918",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8323918?gh_jid=8323918"
+    }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:8498826:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8498826",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-22T22:42:45.000Z",
+    "after": "2026-12-29T17:17:33.000Z",
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826"
+    }
+  },
+  {
+    "id": "2026-12-29T20:08:31.775Z:cloudflare:8498826:DESCRIPTION_CHANGED:descriptionHash",
+    "type": "DESCRIPTION_CHANGED",
+    "jobId": "cloudflare:8498826",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "descriptionHash",
+    "before": "29835174e44dde75fddf542547ef1094c0d97b98cb6783db622061de1b497c99",
+    "after": "0e98c0cb24fd4080bd8b5e8f8357e747d5ccb7ebb24a4bfc8e0e646721ebf58f",
+    "occurredAt": "2026-12-29T20:08:31.775Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826"
+    }
   }
 ]
