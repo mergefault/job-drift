@@ -155020,5 +155020,47 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8498826?gh_jid=8498826"
     }
+  },
+  {
+    "id": "2026-12-30T06:48:45.636Z:cloudflare:8415925:JOB_UPDATED:updatedAt",
+    "type": "JOB_UPDATED",
+    "jobId": "cloudflare:8415925",
+    "company": "cloudflare",
+    "companyName": "Cloudflare",
+    "field": "updatedAt",
+    "before": "2026-12-04T19:24:15.000Z",
+    "after": "2026-12-30T00:26:02.000Z",
+    "occurredAt": "2026-12-30T06:48:45.636Z",
+    "evidence": {
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925"
+    }
+  },
+  {
+    "id": "2026-12-30T06:48:45.636Z:ramp:31bd9e9e-102f-4051-abc1-22cdd7d9617a:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:31bd9e9e-102f-4051-abc1-22cdd7d9617a",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-30T06:48:45.636Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/31bd9e9e-102f-4051-abc1-22cdd7d9617a"
+    }
+  },
+  {
+    "id": "2026-12-30T06:48:45.636Z:ramp:7e531974-caac-46a2-804e-c6c3140bfda4:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:7e531974-caac-46a2-804e-c6c3140bfda4",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-30T06:48:45.636Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/7e531974-caac-46a2-804e-c6c3140bfda4"
+    }
   }
 ]
