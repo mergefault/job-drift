@@ -155118,5 +155118,19 @@
     "evidence": {
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8498766?gh_jid=8498766"
     }
+  },
+  {
+    "id": "2026-12-31T06:48:48.563Z:ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10:JOB_CLOSED:job",
+    "type": "JOB_CLOSED",
+    "jobId": "ramp:be7b0a9e-44b0-4c0f-b947-563c83f5ca10",
+    "company": "ramp",
+    "companyName": "Ramp",
+    "field": null,
+    "before": null,
+    "after": null,
+    "occurredAt": "2026-12-31T06:48:48.563Z",
+    "evidence": {
+      "url": "https://jobs.ashbyhq.com/ramp/be7b0a9e-44b0-4c0f-b947-563c83f5ca10"
+    }
   }
 ]
